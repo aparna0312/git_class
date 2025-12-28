@@ -1,0 +1,41 @@
+LINUX:
+Linux is an free and Open-source operating system with high security. Linux is multi user
+based OS.
+OS: Operating System
+An Operating System (OS) is a software that acts as an interface between computer hardware
+components and the user.
+Every computer system must have at least one operating system to run other programs.
+Applications like Browsers, MS Office, Notepad Games, etc., need some environment to run
+and perform its tasks.
+Key Features of Linux:
+LINUX OS DISTRIBUTIONS:
+Many of the users taken the linux OS and modified according to their requirements and
+released into the market with different names called Linux distribution.
+Linux follows the open-source model.
+Linux has multiuser and multitasking capabilities.
+Security features.
+Linux is used for servers, embedded systems, supercomputers, etc
+RedHat
+Ubuntu
+Debian
+Centos
+Fedora
+Opensuse
+Kali Linux
+Amazon Linux
+HISTORY:
+On Sep 17th 1991, Linus Torvalds a student at the university of Helsinki, Finland, He released
+the first version of the Linux kernel, known as Linux 0.01, as open-source software.
+KERNEL:
+It is the core or the heart of the operating system. It's the central part that manages and
+facilitates communication between the computer's hardware and software.
+SHELL:
+A shell that allows users to interact with the operating system. There are two types of shells.
+Rocky Linux
+The Linux kernel is written in C language.
+ He wrote this program specially for his own PC
+Firstly he wanted to name it as 'Freax' but later it became 'Linux'.
+Today, supercomputers, smart phones, desktop, web servers, tablet, laptops and home
+appliances like washing machines, DVD players, routers, modems, cars, refrigerators, etc
+use Linux OS.
+
